@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-eu-shoe-converter.vercel.app/sitemap.xml

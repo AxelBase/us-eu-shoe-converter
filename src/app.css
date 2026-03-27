@@ -1,0 +1,46 @@
+/* Global styles with a Turquoise theme */
+:root {
+  --brand-turquoise: #3F888F;
+  --brand-turquoise-hover: #2E6469;
+  --brand-turquoise-light: #ecf4f5;
+  --brand-white: #ffffff;
+  --text-dark: #2d3436;
+  --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f0f7f8;
+  color: var(--text-dark);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding-bottom: 80px; /* Space for fixed footer */
+}
+
+/* Bubbly Card Style */
+.card {
+  border: none;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(63, 136, 143, 0.1);
+  transition: var(--transition-smooth);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(63, 136, 143, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-turquoise);
+  border-radius: 10px;
+}
